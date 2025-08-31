@@ -1,0 +1,8 @@
+
+Hello Team,
+
+Please contact us at support@example.com or sales@example.org.
+You can also reach admin@mydomain.net and info@company.co.uk.
+
+Best regards,
+The Example Team

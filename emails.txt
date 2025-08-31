@@ -1,0 +1,4 @@
+admin@mydomain.net
+info@company.co.uk
+sales@example.org
+support@example.com
